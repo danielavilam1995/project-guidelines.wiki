@@ -24,3 +24,16 @@ Primero analizar, y luego programar.
 
 ### 5. No abusar de los comentarios de código.
 Demasiados comentarios dejan ver que el código es poco legible en sí mismo. Requiere simplificación, orden, separación, etc.
+
+### 6. Evitar aplicar ingeniería compleja al proyecto, más allá de lo que se requiere.
+No implementar funcionalidades pensando que "podrían usarse a futuro" porque esto podría cambiar y este tiempo invertido en hacer una "posible funcionalidad futura" sea desperdiciado.
+
+## Anexos - Referencias
+1. Separación de responsabilidades - #1 Programador Senior.
+https://www.youtube.com/watch?v=dt5lFypQ4V4&index=4&list=UUs5ccxrTx9k8DN9YXnHm5AQ
+2. Cohesión - #2 Programador Senior.
+https://www.youtube.com/watch?v=bLEnvIBak60&index=3&list=UUs5ccxrTx9k8DN9YXnHm5AQ
+3. Principio KISS - #3 Programador Senior. 
+https://www.youtube.com/watch?v=nzWRAKmc3Ng&list=UUs5ccxrTx9k8DN9YXnHm5AQ&index=2
+4. Principio YAGNI - #4 Programador Senior
+https://www.youtube.com/watch?v=7w6uRN6ecjI&index=1&list=UUs5ccxrTx9k8DN9YXnHm5AQ
